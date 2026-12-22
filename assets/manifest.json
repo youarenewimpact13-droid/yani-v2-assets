@@ -1,0 +1,294 @@
+{
+  "assets": [
+    {
+      "path": "/assets/brand/opera-crest.svg",
+      "bytes": 64581
+    },
+    {
+      "path": "/assets/brand/yani-wordmark.svg",
+      "bytes": 5999
+    },
+    {
+      "path": "/assets/products/hoodie-black/front.webp",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 187128,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-black/front-depth.webp",
+      "width": 765,
+      "height": 1024,
+      "bytes": 10240,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/hoodie-black/back.webp",
+      "width": 1800,
+      "height": 2400,
+      "bytes": 103978,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-black/back-depth.webp",
+      "width": 768,
+      "height": 1024,
+      "bytes": 9350,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/hoodie-black/hero.webp",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 110422,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-black/macro-01-hood-yani.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 258904,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-black/macro-02-chest-opera.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 286022,
+      "quality": 67
+    },
+    {
+      "path": "/assets/products/hoodie-black/macro-03-cuff-13.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 233872,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-black/macro-04-neck-label.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 277572,
+      "quality": 84
+    },
+    {
+      "path": "/assets/products/hoodie-grey/front.webp",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 425036,
+      "quality": 91
+    },
+    {
+      "path": "/assets/products/hoodie-grey/front-depth.webp",
+      "width": 765,
+      "height": 1024,
+      "bytes": 10310,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/hoodie-grey/back.webp",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 309474,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-grey/back-depth.webp",
+      "width": 765,
+      "height": 1024,
+      "bytes": 9080,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/hoodie-grey/hero.webp",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 270562,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/hoodie-grey/macro-01-hood-cords.webp",
+      "width": 2008,
+      "height": 2008,
+      "bytes": 465878,
+      "quality": 66
+    },
+    {
+      "path": "/assets/products/hoodie-grey/macro-02-cuff-13.webp",
+      "width": 2008,
+      "height": 2008,
+      "bytes": 299538,
+      "quality": 66
+    },
+    {
+      "path": "/assets/products/hoodie-grey/macro-03-chest-opera.webp",
+      "width": 2008,
+      "height": 2008,
+      "bytes": 271542,
+      "quality": 80
+    },
+    {
+      "path": "/assets/products/hoodie-grey/macro-04-neck-label.webp",
+      "width": 2008,
+      "height": 2008,
+      "bytes": 384014,
+      "quality": 66
+    },
+    {
+      "path": "/assets/products/pants-black/front.webp",
+      "width": 1800,
+      "height": 2400,
+      "bytes": 99036,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/front-depth.webp",
+      "width": 768,
+      "height": 1024,
+      "bytes": 8760,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/pants-black/back.webp",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 84514,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/back-depth.webp",
+      "width": 765,
+      "height": 1024,
+      "bytes": 6486,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/pants-black/hero.webp",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 53454,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/macro-01-waist-kansai.webp",
+      "width": 2016,
+      "height": 2016,
+      "bytes": 145824,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/macro-02-ankle-zip.webp",
+      "width": 2016,
+      "height": 2016,
+      "bytes": 242542,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/macro-03-true-opera.webp",
+      "width": 2016,
+      "height": 2016,
+      "bytes": 196114,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-black/macro-04-waist-label.webp",
+      "width": 2016,
+      "height": 2016,
+      "bytes": 282510,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/pants-grey/front.webp",
+      "width": 1800,
+      "height": 2400,
+      "bytes": 338878,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-grey/front-depth.webp",
+      "width": 768,
+      "height": 1024,
+      "bytes": 7606,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/pants-grey/back.webp",
+      "width": 1800,
+      "height": 2400,
+      "bytes": 268788,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-grey/back-depth.webp",
+      "width": 768,
+      "height": 1024,
+      "bytes": 7168,
+      "quality": 88
+    },
+    {
+      "path": "/assets/products/pants-grey/hero.webp",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 184846,
+      "quality": 92
+    },
+    {
+      "path": "/assets/products/pants-grey/macro-01-greatness-thirteen.webp",
+      "width": 2020,
+      "height": 2020,
+      "bytes": 307832,
+      "quality": 66
+    },
+    {
+      "path": "/assets/products/pants-grey/macro-02-ankle-zip.webp",
+      "width": 2020,
+      "height": 2020,
+      "bytes": 285140,
+      "quality": 77
+    },
+    {
+      "path": "/assets/products/pants-grey/macro-03-true-opera.webp",
+      "width": 2020,
+      "height": 2020,
+      "bytes": 279720,
+      "quality": 81
+    },
+    {
+      "path": "/assets/products/pants-grey/macro-04-waist-label.webp",
+      "width": 2020,
+      "height": 2020,
+      "bytes": 281652,
+      "quality": 66
+    },
+    {
+      "path": "/assets/suits/opera-black-suit-look.webp",
+      "width": 1650,
+      "height": 2200,
+      "bytes": 82502,
+      "quality": 92
+    },
+    {
+      "path": "/assets/suits/opera-grey-suit-look.webp",
+      "width": 1650,
+      "height": 2200,
+      "bytes": 159640,
+      "quality": 92
+    },
+    {
+      "path": "/assets/intro/opera-start-frame.webp",
+      "width": 2800,
+      "height": 1867,
+      "bytes": 451624,
+      "quality": 88
+    },
+    {
+      "path": "/assets/intro/opera-depth.webp",
+      "width": 1280,
+      "height": 853,
+      "bytes": 8976,
+      "quality": 92
+    }
+  ],
+  "totalBytes": 7777114,
+  "totalMB": 7.42
+}
