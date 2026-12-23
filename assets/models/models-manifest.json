@@ -1,0 +1,362 @@
+{
+  "version": "v3",
+  "draco": true,
+  "models": {
+    "hoodie-black": {
+      "url": "models/hoodie-black.glb",
+      "bytes": 397220,
+      "size_mb": 0.38,
+      "triangles": 60020,
+      "watertight": false,
+      "align": {
+        "rot_y_deg": 0,
+        "silhouette_iou": 0.8759
+      },
+      "bounds": {
+        "min": [
+          -0.8641,
+          -1.2007,
+          -0.5737
+        ],
+        "max": [
+          0.8631,
+          1.2002,
+          0.5734
+        ]
+      },
+      "hotspots": [
+        {
+          "id": "01",
+          "title": "YANI",
+          "side": "front",
+          "zoom": 3.4,
+          "pos": [
+            -0.0005,
+            0.9361,
+            0.5398
+          ],
+          "normal": [
+            0.0102,
+            0.6047,
+            0.7964
+          ]
+        },
+        {
+          "id": "02",
+          "title": "ODESA OPERA",
+          "side": "front",
+          "zoom": 2.4,
+          "pos": [
+            -0.0005,
+            0.0237,
+            0.3032
+          ],
+          "normal": [
+            0.0006,
+            0.4156,
+            0.9095
+          ]
+        },
+        {
+          "id": "03",
+          "title": "THIRTEEN",
+          "side": "front",
+          "zoom": 3.6,
+          "pos": [
+            -0.6482,
+            -0.7686,
+            0.0616
+          ],
+          "normal": [
+            0.751,
+            -0.0129,
+            0.6602
+          ]
+        },
+        {
+          "id": "04",
+          "title": "CLEAN BACK",
+          "side": "back",
+          "zoom": 1.6,
+          "pos": [
+            -0.0005,
+            0.0477,
+            -0.2839
+          ],
+          "normal": [
+            0.0341,
+            0.1045,
+            -0.9939
+          ]
+        }
+      ]
+    },
+    "hoodie-grey": {
+      "url": "models/hoodie-grey.glb",
+      "bytes": 707232,
+      "size_mb": 0.67,
+      "triangles": 57864,
+      "watertight": false,
+      "align": {
+        "rot_y_deg": 0,
+        "silhouette_iou": 0.8806
+      },
+      "bounds": {
+        "min": [
+          -0.8664,
+          -1.2011,
+          -0.4999
+        ],
+        "max": [
+          0.8658,
+          1.1999,
+          0.4985
+        ]
+      },
+      "hotspots": [
+        {
+          "id": "01",
+          "title": "YANI",
+          "side": "front",
+          "zoom": 3.4,
+          "pos": [
+            -0.0003,
+            0.9358,
+            0.4477
+          ],
+          "normal": [
+            0.1653,
+            0.587,
+            0.7926
+          ]
+        },
+        {
+          "id": "02",
+          "title": "ODESA OPERA",
+          "side": "front",
+          "zoom": 2.4,
+          "pos": [
+            -0.0003,
+            0.0234,
+            0.3275
+          ],
+          "normal": [
+            0.0205,
+            0.4112,
+            0.9113
+          ]
+        },
+        {
+          "id": "03",
+          "title": "THIRTEEN",
+          "side": "front",
+          "zoom": 3.6,
+          "pos": [
+            -0.655,
+            -0.7689,
+            0.0809
+          ],
+          "normal": [
+            0.6356,
+            0.0327,
+            0.7713
+          ]
+        },
+        {
+          "id": "04",
+          "title": "CLEAN BACK",
+          "side": "back",
+          "zoom": 1.6,
+          "pos": [
+            -0.0003,
+            0.0474,
+            -0.2732
+          ],
+          "normal": [
+            0.0349,
+            0.0639,
+            -0.9973
+          ]
+        }
+      ]
+    },
+    "pants-black": {
+      "url": "models/pants-black.glb",
+      "bytes": 267364,
+      "size_mb": 0.25,
+      "triangles": 44108,
+      "watertight": false,
+      "align": {
+        "rot_y_deg": 0,
+        "silhouette_iou": 0.9364
+      },
+      "bounds": {
+        "min": [
+          -0.5644,
+          -1.1975,
+          -0.3257
+        ],
+        "max": [
+          0.5641,
+          1.2013,
+          0.3258
+        ]
+      },
+      "hotspots": [
+        {
+          "id": "01",
+          "title": "WIDE WAIST",
+          "side": "front",
+          "zoom": 2.6,
+          "pos": [
+            -0.0002,
+            0.8895,
+            0.2745
+          ],
+          "normal": [
+            0.1766,
+            -0.0447,
+            0.9833
+          ]
+        },
+        {
+          "id": "02",
+          "title": "TRUE OPERA",
+          "side": "front",
+          "zoom": 3.5,
+          "pos": [
+            -0.2315,
+            -0.9097,
+            0.0184
+          ],
+          "normal": [
+            0.2613,
+            -0.1038,
+            0.9597
+          ]
+        },
+        {
+          "id": "03",
+          "title": "HIDDEN ZIP",
+          "side": "front",
+          "zoom": 3.3,
+          "pos": [
+            0.2819,
+            -0.8017,
+            0.0536
+          ],
+          "normal": [
+            -0.3157,
+            -0.1576,
+            0.9357
+          ]
+        },
+        {
+          "id": "04",
+          "title": "BACK 13",
+          "side": "back",
+          "zoom": 3.4,
+          "pos": [
+            0.1522,
+            -0.8017,
+            -0.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ]
+    },
+    "pants-grey": {
+      "url": "models/pants-grey.glb",
+      "bytes": 700336,
+      "size_mb": 0.67,
+      "triangles": 38358,
+      "watertight": false,
+      "align": {
+        "rot_y_deg": 0,
+        "silhouette_iou": 0.9436
+      },
+      "bounds": {
+        "min": [
+          -0.5537,
+          -1.2008,
+          -0.2529
+        ],
+        "max": [
+          0.5541,
+          1.2024,
+          0.2523
+        ]
+      },
+      "hotspots": [
+        {
+          "id": "01",
+          "title": "GREATNESS THIRTEEN",
+          "side": "front",
+          "zoom": 2.6,
+          "pos": [
+            -0.0054,
+            0.6496,
+            0.2431
+          ],
+          "normal": [
+            -0.0394,
+            0.0494,
+            0.998
+          ]
+        },
+        {
+          "id": "02",
+          "title": "TRUE OPERA",
+          "side": "front",
+          "zoom": 3.5,
+          "pos": [
+            -0.1771,
+            -0.9004,
+            0.0024
+          ],
+          "normal": [
+            0.3538,
+            -0.2063,
+            0.9123
+          ]
+        },
+        {
+          "id": "03",
+          "title": "HIDDEN ZIP",
+          "side": "front",
+          "zoom": 3.3,
+          "pos": [
+            0.2273,
+            -0.7923,
+            0.0152
+          ],
+          "normal": [
+            0.2643,
+            -0.1156,
+            0.9575
+          ]
+        },
+        {
+          "id": "04",
+          "title": "BACK 13",
+          "side": "back",
+          "zoom": 3.4,
+          "pos": [
+            0.1497,
+            -0.8043,
+            -0.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ]
+    }
+  }
+}
